@@ -8,7 +8,7 @@
   <!-- 1. วาง Script ไว้บนสุดเพื่อให้ทำงานทันทีโดยไม่ต้องรอโหลดหน้าจอ -->
   <script>
     const routes = {
-      '/akachia': '/Akachia'
+      '/Akachia': '/akachia'
     };
 
     const path = window.location.pathname;
@@ -33,7 +33,7 @@
           if (timerEl) timerEl.textContent = seconds;
           if (seconds <= 0) {
             clearInterval(interval);
-            window.location.replace('/Akachia/');
+            window.location.replace('/akachia/');
           }
         }, 1000);
       });
